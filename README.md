@@ -30,7 +30,8 @@ runner/.spite/build/runner.exe --compiler=path/to/spite.exe --cases=a_case,anoth
 runner/.spite/build/runner.exe --runs=7 --budget=30               the defaults
 ```
 
-Every value is a named setting of the runner's `Environment` (`runner/environment.spite`), given on the command line or
+Every value is a named setting of the runner's `Environment` (`spite/environment.spite`, the `spite` folder beside the
+programs that the runner and the cases with a size load with `load "../spite"`), given on the command line or
 as an environment variable (`CASES=a_case`); `--python=` names the Python to run `naive.py` with (`python` by default).
 For every case named (all of them when none is), the runner builds the Spite program with the compiler given (by
 default `../spite_compiler/.spite/spite.exe`, the compiler `bash scripts/bootstrap.sh --install` leaves in the

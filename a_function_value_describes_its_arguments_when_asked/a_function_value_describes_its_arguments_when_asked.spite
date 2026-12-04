@@ -34,6 +34,6 @@ func apply_all(scorer: Scorer, count: Integer): Long {
     return applied
 }
 
-func apply(change: Spite.Function<Integer, Integer>, value: Integer): Integer {
+func apply(change: Function<Integer, Integer>, value: Integer): Integer {
     return change(value)
 }

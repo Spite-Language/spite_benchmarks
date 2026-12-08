@@ -1,7 +1,7 @@
 var clock = Clock()
 var console = Console()
-
 var tally = Tally()
+
 var counted = 0
 var total: Long = 0
 var calls = 0

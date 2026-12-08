@@ -1,4 +1,5 @@
 var rules = Rules()
+
 var number: Integer
 
 func Visit(new_number: Integer) {

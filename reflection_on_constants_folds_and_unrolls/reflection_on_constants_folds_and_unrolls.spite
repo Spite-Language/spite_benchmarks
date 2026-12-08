@@ -55,6 +55,6 @@ func total_of(stats: Stats): Integer {
     return running
 }
 
-func add_attribute(attribute: Spite.Attribute<Integer>) {
+func add_attribute(attribute: Attribute<Integer>) {
     running = running + attribute.value
 }

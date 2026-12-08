@@ -18,7 +18,7 @@ func run(system: Mover, entity_count: Integer) {
     }
 }
 
-func find_attribute(attribute: Spite.AttributeDeclaration, row: $row_type, entity: Integer) {
+func find_attribute(attribute: AttributeDeclaration, row: $row_type, entity: Integer) {
     if attribute.class == Entity {
         row.attributes[attribute].value = Entity(entity)
         note(entity)
@@ -36,7 +36,7 @@ func note(dense: Integer) {
     found.append(dense)
 }
 
-func fill_attribute(attribute: Spite.AttributeDeclaration, row: $row_type, rows: List<Integer>, entity: Integer) {
+func fill_attribute(attribute: AttributeDeclaration, row: $row_type, rows: List<Integer>, entity: Integer) {
     if attribute.class == Entity {
         row.attributes[attribute].value = Entity(entity)
     } else {

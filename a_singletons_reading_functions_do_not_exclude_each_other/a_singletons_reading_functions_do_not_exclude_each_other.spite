@@ -1,7 +1,7 @@
 var console = Console()
 var clock = Clock()
-
 var transforms = Transforms()
+
 var row_total = 15000
 
 func ASingletonsReadingFunctionsDoNotExcludeEachOther() {

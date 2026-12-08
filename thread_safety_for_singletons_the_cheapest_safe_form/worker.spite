@@ -1,5 +1,6 @@
 var counter = HitCounter()
 var settings = Settings()
+
 var rounds: Integer
 
 func Worker(new_rounds: Integer) {

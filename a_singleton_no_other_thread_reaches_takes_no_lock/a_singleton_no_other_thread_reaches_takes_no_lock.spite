@@ -1,6 +1,5 @@
 var console = Console()
 var clock = Clock()
-
 var ledger = Ledger()
 
 func ASingletonNoOtherThreadReachesTakesNoLock() {

@@ -1,5 +1,5 @@
 type Measured {
-    measure: Spite.Function<Double>
+    measure: Function<Double>
 }
 
 var clock = Clock()

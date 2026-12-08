@@ -1,7 +1,7 @@
 var clock = Clock()
 var console = Console()
-
 var library = Library()
+
 var sorter = Sorter()
 
 func CountsStayPlainForWhatOneOfTheCallsRunAtOnceCounts() {

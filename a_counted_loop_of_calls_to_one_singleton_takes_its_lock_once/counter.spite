@@ -1,4 +1,5 @@
 var tally = Tally()
+
 var rounds: Integer
 
 func Counter(new_rounds: Integer) {

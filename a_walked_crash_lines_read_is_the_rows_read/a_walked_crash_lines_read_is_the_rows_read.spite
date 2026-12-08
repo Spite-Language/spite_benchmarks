@@ -6,11 +6,11 @@ type Moving {
 
 var clock = Clock()
 var console = Console()
+var positions = Column<Position>()
+var velocities = Column<Velocity>()
 
 var mover = Mover()
 var runner = Runner<Moving>()
-var positions = Column<Position>()
-var velocities = Column<Velocity>()
 var entity_count = 100000
 
 func AWalkedCrashLinesReadIsTheRowsRead() {

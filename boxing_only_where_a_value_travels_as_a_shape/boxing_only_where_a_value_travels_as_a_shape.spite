@@ -4,6 +4,7 @@ type Printable {
 
 var clock = Clock()
 var console = Console()
+
 var _value_count = 90000
 
 func BoxingOnlyWhereAValueTravelsAsAShape() {

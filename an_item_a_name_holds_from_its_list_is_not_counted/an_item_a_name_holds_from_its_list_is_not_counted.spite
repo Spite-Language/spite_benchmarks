@@ -1,9 +1,11 @@
 var clock = Clock()
 var console = Console()
+
 var columns = List<Column>()
 var weights = List<Integer>()
 var hits = 0
 var last = 0
+
 var _last_weight_index = 99999
 
 func AnItemANameHoldsFromItsListIsNotCounted() {

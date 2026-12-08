@@ -1,6 +1,8 @@
 var clock = Clock()
 var console = Console()
+
 var values = List<Integer>()
+
 var _value_range = 101
 var _round_count = 300
 

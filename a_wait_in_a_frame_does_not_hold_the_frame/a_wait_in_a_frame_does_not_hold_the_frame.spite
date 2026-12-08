@@ -1,9 +1,11 @@
 var clock = Clock()
 var console = Console()
 var program = Program()
+
 var saver = Saver()
 var frames = 0
 var checksum: Long = 0
+
 var _steps_per_draw = 20000
 
 func AWaitInAFrameDoesNotHoldTheFrame() {

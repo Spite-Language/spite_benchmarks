@@ -1,6 +1,8 @@
 var clock = Clock()
 var console = Console()
+
 var scorer: Scorer? = null
+
 var _application_count = 2000000
 
 func AFunctionValueDescribesItsArgumentsWhenAsked() {

@@ -1,5 +1,6 @@
 var clock = Clock()
 var console = Console()
+
 var mover = Mover()
 var healer = Healer()
 var positions = List<Position>()

@@ -1,10 +1,12 @@
 var clock = Clock()
 var console = Console()
 var environment = Environment()
+
 var units: Long = 0
 var by_cell: Long = 0
 var fingerprints: Long = 0
 var first_customer = 0
+
 var _random_multiplier: Long = 48271
 var _random_modulus: Long = 2147483647
 

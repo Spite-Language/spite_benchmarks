@@ -1,8 +1,10 @@
 var clock = Clock()
 var console = Console()
+
 var log = EventLog()
 var logged = 0
 var count = 0
+
 var _event_count = 250000
 
 func ThreadSafetyForSingletonsTheRestOfThePlan() {

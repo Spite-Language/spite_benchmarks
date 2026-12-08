@@ -1,10 +1,12 @@
 var clock = Clock()
 var console = Console()
 var environment = Environment()
+
 var running: Long = 0
 var audits: Long = 0
 var first_id = 0
 var last_id = 0
+
 var _random_multiplier: Long = 48271
 var _random_modulus: Long = 2147483647
 var _checksum_modulus: Long = 1000000007

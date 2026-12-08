@@ -1,7 +1,9 @@
 var clock = Clock()
 var console = Console()
+
 var sorted_in_order = false
 var weighted_sum: Long = 0
+
 var _number_count = 2000000
 var _random_multiplier: Long = 48271
 var _random_modulus: Long = 2147483647

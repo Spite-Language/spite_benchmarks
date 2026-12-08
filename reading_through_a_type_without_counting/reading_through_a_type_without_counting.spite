@@ -1,6 +1,8 @@
 var clock = Clock()
 var console = Console()
+
 var mover = Mover()
+
 var _tick_count = 200
 
 func ReadingThroughATypeWithoutCounting() {

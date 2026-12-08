@@ -6,6 +6,7 @@ type Moving {
 
 var clock = Clock()
 var console = Console()
+
 var mover = Mover()
 var runner = Runner<Moving>()
 var positions = Column<Position>()

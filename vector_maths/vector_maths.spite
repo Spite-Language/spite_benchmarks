@@ -1,7 +1,9 @@
 var clock = Clock()
 var console = Console()
+
 var checksum: Long = 0
 var ended: Long = 0
+
 var _step_count = 5000000
 
 func VectorMaths() {

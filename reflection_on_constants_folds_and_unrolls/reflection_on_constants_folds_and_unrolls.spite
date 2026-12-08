@@ -1,6 +1,8 @@
 var clock = Clock()
 var console = Console()
+
 var running = 0
+
 var _party_size = 200000
 
 func ReflectionOnConstantsFoldsAndUnrolls() {

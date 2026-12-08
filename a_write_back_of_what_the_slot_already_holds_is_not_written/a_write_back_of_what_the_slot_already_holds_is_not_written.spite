@@ -1,5 +1,6 @@
 var clock = Clock()
 var console = Console()
+
 var desk = Desk()
 var total = 0
 

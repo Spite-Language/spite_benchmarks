@@ -1,7 +1,9 @@
 var clock = Clock()
 var console = Console()
+
 var first_file = File(".spite/reads_in_a_row_first.txt")
 var second_file = File(".spite/reads_in_a_row_second.txt")
+
 var _words_per_file = 4000
 
 func ReadsInARowOverlap() {

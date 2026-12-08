@@ -1,5 +1,6 @@
 var clock = Clock()
 var console = Console()
+
 var characters_read = 0
 var removed = false
 

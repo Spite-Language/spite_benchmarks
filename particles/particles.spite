@@ -1,7 +1,9 @@
 var clock = Clock()
 var console = Console()
+
 var height_checksum: Long = 0
 var spread_checksum: Long = 0
+
 var _tick_count = 300
 
 func Particles() {

@@ -1,5 +1,6 @@
 var level: Long = 0
 var phase = 0
+
 var _sample_count = 30000000
 var _half_period = 500
 

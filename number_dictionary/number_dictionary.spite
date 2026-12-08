@@ -1,8 +1,10 @@
 var clock = Clock()
 var console = Console()
+
 var entries = 0
 var found_keys = 0
 var found_total: Long = 0
+
 var _entry_count = 500000
 var _lookups_per_round = 500000
 

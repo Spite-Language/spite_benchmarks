@@ -1,8 +1,10 @@
 var clock = Clock()
 var console = Console()
+
 var ended_x = 0.0
 var ended_y = 0.0
 var ended_z = 0.0
+
 var _step_count = 20000000
 
 func ObjectsThatNeverLeaveTheirFunctionLiveInTheFrame() {

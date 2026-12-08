@@ -1,9 +1,11 @@
 var clock = Clock()
 var console = Console()
 var environment = Environment()
+
 var recalculated_total: Long = 0
 var last_value: Long = 0
 var placements: Long = 0
+
 var _random_multiplier: Long = 48271
 var _random_modulus: Long = 2147483647
 var _edit_stride = 7919

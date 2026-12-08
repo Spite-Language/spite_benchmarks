@@ -1,6 +1,8 @@
 var clock = Clock()
 var console = Console()
+
 var by_number = Dictionary<Integer, Integer>()
+
 var _key_multiplier = 7919
 var _key_range = 1000003
 

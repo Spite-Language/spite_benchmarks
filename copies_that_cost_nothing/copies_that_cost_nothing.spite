@@ -1,6 +1,8 @@
 var clock = Clock()
 var console = Console()
+
 var origin = Point(0, 0)
+
 var _trial_count = 20000000
 
 func CopiesThatCostNothing() {

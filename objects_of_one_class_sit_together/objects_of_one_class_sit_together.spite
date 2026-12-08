@@ -1,9 +1,11 @@
 var clock = Clock()
 var console = Console()
+
 var points = List<Point>()
 var notes = List<Note>()
 var total: Long = 0
 var noted = 0
+
 var _object_count = 300000
 
 func ObjectsOfOneClassSitTogether() {

@@ -1,6 +1,7 @@
 var clock = Clock()
 var console = Console()
 var environment = Environment()
+
 var words = ["alpha", "beta", "gamma", "delta", "value", "count", "index", "total"]
 var symbols = ["+", "=", "(", ")", ";", "*"]
 var identifiers: Long = 0
@@ -8,6 +9,7 @@ var numbers: Long = 0
 var symbol_count: Long = 0
 var number_total: Long = 0
 var checksums: Long = 0
+
 var _random_multiplier: Long = 48271
 var _random_modulus: Long = 2147483647
 var _lowercase_z_code = 122

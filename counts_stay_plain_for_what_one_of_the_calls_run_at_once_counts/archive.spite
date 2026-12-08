@@ -1,5 +1,6 @@
 var letters = List<Letter>()
 var kept_total = 0
+
 var _letter_count = 2000
 var _round_count = 2000
 

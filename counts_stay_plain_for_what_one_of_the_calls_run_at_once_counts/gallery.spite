@@ -1,5 +1,6 @@
 var paintings = List<Painting>()
 var hung_total = 0
+
 var _painting_count = 2000
 var _round_count = 2000
 

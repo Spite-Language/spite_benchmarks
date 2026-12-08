@@ -1,7 +1,9 @@
 var clock = Clock()
 var console = Console()
+
 var total: Long = 0
 var numbers = 0
+
 var _body_count = 200000
 
 func AListsTemplatesReadItsElementsWithoutCountingThem() {

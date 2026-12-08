@@ -1,7 +1,9 @@
 var clock = Clock()
 var console = Console()
+
 var from = List<Float>()
 var into = List<Float>()
+
 var _round_count = 2000
 
 func ALoopOverPlainValuesReadsItsCountOnceAndItsItemsUnchecked() {

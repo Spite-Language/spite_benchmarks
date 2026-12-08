@@ -1,5 +1,6 @@
 var clock = Clock()
 var console = Console()
+
 var _round_trip_count = 30000000
 var _value_range = 160000
 var _negative_offset = 20000

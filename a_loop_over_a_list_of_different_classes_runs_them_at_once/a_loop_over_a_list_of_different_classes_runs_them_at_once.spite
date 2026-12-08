@@ -4,6 +4,7 @@ type Voice {
 
 var clock = Clock()
 var console = Console()
+
 var sine = Sine()
 var square = Square()
 var saw = Saw()

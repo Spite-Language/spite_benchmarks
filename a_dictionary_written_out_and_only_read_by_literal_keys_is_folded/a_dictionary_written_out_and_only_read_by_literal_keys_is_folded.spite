@@ -1,5 +1,6 @@
 var clock = Clock()
 var console = Console()
+
 var _result_count = 200000
 
 func ADictionaryWrittenOutAndOnlyReadByLiteralKeysIsFolded() {

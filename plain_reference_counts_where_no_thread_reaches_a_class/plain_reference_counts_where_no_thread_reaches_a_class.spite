@@ -1,5 +1,6 @@
 var console = Console()
 var clock = Clock()
+
 var _summing_limit = 20000000
 var _point_count = 200000
 var _second_coordinate_range = 700

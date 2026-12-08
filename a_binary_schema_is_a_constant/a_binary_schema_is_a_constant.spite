@@ -1,7 +1,9 @@
 var clock = Clock()
 var console = Console()
+
 var writer = BinaryWriter<Reading>()
 var reader = BinaryReader<Reading>()
+
 var _header_count = 200000
 
 func ABinarySchemaIsAConstant() {

@@ -1,5 +1,6 @@
 var clock = Clock()
 var console = Console()
+
 var _entity_count = 3000000
 
 func AnArgumentItsCallerHoldsIsPassedWithoutCounting() {

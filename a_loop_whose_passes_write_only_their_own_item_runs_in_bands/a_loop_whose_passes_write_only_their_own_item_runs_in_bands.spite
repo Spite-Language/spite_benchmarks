@@ -1,5 +1,6 @@
 var clock = Clock()
 var console = Console()
+
 var orbits = List<Orbit>()
 
 func ALoopWhosePassesWriteOnlyTheirOwnItemRunsInBands() {

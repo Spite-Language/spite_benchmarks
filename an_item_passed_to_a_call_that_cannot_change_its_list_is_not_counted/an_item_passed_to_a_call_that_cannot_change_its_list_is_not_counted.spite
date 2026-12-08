@@ -1,5 +1,6 @@
 var clock = Clock()
 var console = Console()
+
 var playlist: Playlist
 
 func AnItemPassedToACallThatCannotChangeItsListIsNotCounted() {

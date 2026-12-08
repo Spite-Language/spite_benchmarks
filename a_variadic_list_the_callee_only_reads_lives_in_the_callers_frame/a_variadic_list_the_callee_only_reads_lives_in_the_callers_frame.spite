@@ -1,5 +1,6 @@
 var clock = Clock()
 var console = Console()
+
 var _round_count = 2000000
 
 func AVariadicListTheCalleeOnlyReadsLivesInTheCallersFrame() {

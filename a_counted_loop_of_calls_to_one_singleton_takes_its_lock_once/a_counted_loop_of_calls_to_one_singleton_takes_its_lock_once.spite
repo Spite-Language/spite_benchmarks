@@ -1,10 +1,12 @@
 var clock = Clock()
 var console = Console()
+
 var tally = Tally()
 var counted = 0
 var total: Long = 0
 var calls = 0
 var largest = 0
+
 var _call_count = 5000000
 
 func ACountedLoopOfCallsToOneSingletonTakesItsLockOnce() {

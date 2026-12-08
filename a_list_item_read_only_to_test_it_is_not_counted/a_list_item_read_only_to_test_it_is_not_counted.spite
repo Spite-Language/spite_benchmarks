@@ -1,8 +1,10 @@
 var clock = Clock()
 var console = Console()
+
 var entries = List<Entry>()
 var found = 0
 var keys = 0
+
 var _entry_count = 200000
 var _probe_count = 20000000
 var _probe_stride = 7919

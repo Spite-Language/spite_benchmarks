@@ -8,6 +8,7 @@ var program = Program()
 var environment = Environment()
 var clock = Clock()
 var zones = TimeZones()
+
 var here = ""
 var master_compiler = ""
 var compiler = ""
@@ -20,6 +21,7 @@ var best = Dictionary<String, Long>()
 var run_limit: Long = 300
 var results_path: Path = "results.json"
 var readme_path: Path = "README.md"
+
 var _longest_reason = 200
 var _longest_shown_answer = 120
 

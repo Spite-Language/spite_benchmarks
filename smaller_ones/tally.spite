@@ -1,5 +1,6 @@
 var total: Long = 0
 var large = 0
+
 var _large_threshold = 900
 
 func count_value(value: Integer) {

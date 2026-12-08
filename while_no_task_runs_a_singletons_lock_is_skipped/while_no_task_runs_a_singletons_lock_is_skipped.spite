@@ -1,5 +1,6 @@
 var clock = Clock()
 var console = Console()
+
 var tally = Tally()
 var first = 0
 var reached = 0

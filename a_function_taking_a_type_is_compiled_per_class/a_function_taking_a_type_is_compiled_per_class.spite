@@ -4,6 +4,7 @@ type Measured {
 
 var clock = Clock()
 var console = Console()
+
 var _step_count = 20000000
 
 func AFunctionTakingATypeIsCompiledPerClass() {

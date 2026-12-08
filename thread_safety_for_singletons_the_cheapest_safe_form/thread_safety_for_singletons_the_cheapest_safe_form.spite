@@ -1,5 +1,6 @@
 var console = Console()
 var clock = Clock()
+
 var counter = HitCounter()
 var journal = Journal()
 var settings = Settings()

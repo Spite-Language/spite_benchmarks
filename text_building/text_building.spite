@@ -1,7 +1,9 @@
 var clock = Clock()
 var console = Console()
+
 var built_length = 0
 var joined_length = 0
+
 var _item_count = 3000000
 
 func TextBuilding() {

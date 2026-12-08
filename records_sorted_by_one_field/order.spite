@@ -1,6 +1,3 @@
-var _customer_count: Long = 50000
-var _product_count: Long = 2000
-var _price_range: Long = 500
 var id: Integer
 var placed_at: Long
 var customer: Integer
@@ -9,6 +6,10 @@ var quantity: Integer
 var price: Integer
 var region: Integer
 var status: Integer
+
+var _customer_count: Long = 50000
+var _product_count: Long = 2000
+var _price_range: Long = 500
 
 func Order(made_id: Integer, seed: Long) {
     id = made_id

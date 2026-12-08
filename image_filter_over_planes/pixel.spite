@@ -1,9 +1,10 @@
-var _largest_channel = 255
-var _green_luminance_weight = 150
 var red: Integer
 var green: Integer
 var blue: Integer
 var alpha: Integer
+
+var _largest_channel = 255
+var _green_luminance_weight = 150
 
 func Pixel(seed: Long) {
     red = seed % 256

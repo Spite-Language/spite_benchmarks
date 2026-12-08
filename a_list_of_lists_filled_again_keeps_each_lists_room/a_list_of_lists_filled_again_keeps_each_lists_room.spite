@@ -1,9 +1,11 @@
 var clock = Clock()
 var console = Console()
+
 var orders = List<Order>()
 var buckets = List<List<Order>>()
 var total: Long = 0
 var seed: Long = 777
+
 var _order_count = 200000
 var _random_multiplier: Long = 1103515245
 var _random_increment: Long = 12345

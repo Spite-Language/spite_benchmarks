@@ -1,5 +1,6 @@
 var clock = Clock()
 var console = Console()
+
 var _summing_limit = 20000000
 
 func TheThreadPoolOnlyWhereAParallelIsMade() {

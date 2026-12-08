@@ -1,6 +1,8 @@
 var clock = Clock()
 var console = Console()
+
 var particles = List<Particle>()
+
 var _particle_count = 200000
 var _tick_count = 200
 
